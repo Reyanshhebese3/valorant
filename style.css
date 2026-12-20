@@ -1,0 +1,58 @@
+html, body {
+    margin: 0;
+    height: 100%;
+    overflow: hidden;
+}
+
+#startOverlay {
+    position: fixed;
+    inset: 0;
+    z-index:10;
+    background-image: 
+        linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+        url("images/avlorantbgloadingscreenshotinraneg.webp");
+    background-size: cover;
+    background-position: center;
+    cursor:pointer;
+}
+
+#startOverlay.hidden {
+    display: none;
+}
+
+#StartingScreenForNewPlayers {
+    position:fixed;
+    top: 50px;
+    left: 50px;
+    width: min(900px, 90Vw);
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    container-type: size;
+    overflow: hidden;
+} 
+    
+#StartingScreenForNewPlayers Span {  
+    font-size: min(14cqw, 60cqh);
+    font-family:'Anton',impact, sans-serif;
+    color:white;
+    text-transform: uppercase;
+    line-height: 1;
+    letter-spacing: -2px;
+    transform: min(1cqw, 80cqh);
+
+}
+
+body {
+    margin: 0;
+    background-image: 
+        linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+        url("images/avlorantbgloadingscreenshotinraneg.webp");
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
